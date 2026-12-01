@@ -1,0 +1,32 @@
+Planar.doublyStochastic_rounding_clog {n : ℕ} (A : Fin n → Fin n → ℝ) (hnonneg : ∀ (i j : Fin n), 0 ≤ A i j)
+  (hrow : ∀ (i : Fin n), ∑ j, A i j = 1) (hcol : ∀ (j : Fin n), ∑ i, A i j = 1) :
+  ∃ π, ∀ (i j : Fin (n + 1)), |Planar.permutationPrefix π i j - Planar.matrixPrefix A i j| ≤ ↑(Nat.clog 2 n) / 2
+Planar.exists_copula_lift (μ : MeasureTheory.Measure Planar.Square) [MeasureTheory.IsProbabilityMeasure μ] :
+  ∃ ν q₁ q₂,
+    MeasureTheory.IsProbabilityMeasure ν ∧
+      Planar.HasUniformMarginals ν ∧
+        Measurable q₁ ∧ Measurable q₂ ∧ Monotone q₁ ∧ Monotone q₂ ∧ MeasureTheory.Measure.map (Prod.map q₁ q₂) ν = μ
+Planar.planar_equal_weight_approximation_clog (μ : MeasureTheory.Measure Planar.Square)
+  [MeasureTheory.IsProbabilityMeasure μ] {n : ℕ} (hn : 0 < n) :
+  ∃ z,
+    Planar.starError μ (Planar.empirical z) ≤ (↑(Nat.clog 2 n) / 2 + 1) / ↑n ∧
+      Planar.rectangleError μ (Planar.empirical z) ≤ (2 * ↑(Nat.clog 2 n) + 4) / ↑n
+Planar.planar_gates_of_hell_bound (μ : MeasureTheory.Measure Planar.Square) [MeasureTheory.IsProbabilityMeasure μ]
+  {n : ℕ} (hn : 0 < n) :
+  Planar.equalWeightStarError μ n ≤ (↑(Nat.clog 2 n) / 2 + 1) / ↑n ∧
+    Planar.equalWeightRectangleError μ n ≤ (2 * ↑(Nat.clog 2 n) + 4) / ↑n
+'Planar.quantile_split_exists_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.cumulative_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.permutation_of_unit_cdfs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.doublyStochastic_rounding_clog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.exists_rightQuantileCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.randomizedCDF_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.rightQuantile_map_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.exists_copula_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.exists_permuton_closedStarBound_clog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.closedStarBound_lowerStarBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.lowerStarBound_map_empirical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.lowerStarBound_rect_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.exists_equalWeight_lowerStarBound_clog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.planar_equal_weight_approximation_clog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planar.planar_gates_of_hell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

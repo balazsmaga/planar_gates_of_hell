@@ -1,0 +1,9 @@
+import Planar.Main
+#print axioms Planar.exists_permuton_closedStarBound
+#print axioms Planar.exists_permuton_closedStarBound_clog
+#print axioms Planar.lowerStarBound_map_empirical
+#print axioms Planar.lowerStarBound_closed_rectangle
+#print axioms Planar.exists_copula_lift
+#print axioms Planar.exists_equalWeight_lowerStarBound
+#print axioms Planar.planar_equal_weight_approximation_clog
+#print axioms Planar.planar_gates_of_hell_bound

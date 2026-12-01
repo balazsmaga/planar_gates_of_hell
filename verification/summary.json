@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build_exit_code": 0,
+  "trust_zero_audit_exit_code": 0,
+  "forbidden_source_tokens": [],
+  "theorem_axioms": {
+    "Planar.quantile_split_exists_nat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.cumulative_rounding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.permutation_of_unit_cdfs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.doublyStochastic_rounding_clog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.exists_rightQuantileCut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.randomizedCDF_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.rightQuantile_map_volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.exists_copula_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.exists_permuton_closedStarBound_clog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.closedStarBound_lowerStarBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.lowerStarBound_map_empirical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.lowerStarBound_rect_diff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.exists_equalWeight_lowerStarBound_clog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.planar_equal_weight_approximation_clog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Planar.planar_gates_of_hell_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_sha256": {
+    "Planar.lean": "c93d0f4b29463416e48bdcdd4aebc9458b02d0341e0b848854e871f74ca1ec08",
+    "AxiomAudit.lean": "352b8b414a45b4eee9b99fb081759baca3159a7e2b109ae5a8522596c1bf42e1",
+    "Planar/CopulaLift.lean": "de2cf34c9d93328e65c95d7ba0ab8a8b3f48fbf0ff23cd32bcb3b15e68ffc834",
+    "Planar/CumulativeRounding.lean": "ed3fabb8b6fba2064dbb1bb6bbbd0ff2371f737ac1acb192db542660acc9ad36",
+    "Planar/Discrepancy.lean": "a680c87c516fe9dab8e8c1b14bf5768110cb30780d21c1400ce23d64cc904a19",
+    "Planar/EndpointTransfer.lean": "dd5aa7adee9cec9c85e7e2ca5c5be627dc7d08c1824d1321fa25faadb001573b",
+    "Planar/ListMatrixBridge.lean": "c3dae0c0748b0b3db86de18d9db6786dbe1988126eb63aaed4326a545b4e7d40",
+    "Planar/Main.lean": "267cd270613095c7c343c88c836e03808aeb049a85373382daa2337af5c11886",
+    "Planar/MatrixCDF.lean": "2d50de8de215e95989027b7461e9400873b2a770942cd6972b82b2399027b4ae",
+    "Planar/MatrixRounding.lean": "f080ba944907ed833fc5662e3e8bd009e0be92b83496bc46ce68d7e3356e321f",
+    "Planar/MeasureAudit.lean": "6089f26bd5c64e898b948288586fc7685ede9ab8f4f6534bc546cc628ed2a76e",
+    "Planar/MeasureTransfer.lean": "b6c1f3090ac511dd93ee5c0b672b37a08a43718f8a41d02357c031d108961b96",
+    "Planar/PermutationExtraction.lean": "cb5b55dab70b0262cd32eb40f2f5c329bf3a21cb58fc05cc046609caf680512c",
+    "Planar/PermutonApproximation.lean": "d15d196b76abe96d5c00fa040065d9038e79878cebeb18c0bcf3acbec54d1904",
+    "Planar/QuantileFoundation.lean": "0af77bb3d700a450fb6e95bb4ac76c1aed6097963644664f8359295d5b81de84",
+    "Planar/QuantileLaw.lean": "d5a392c9e0d66bfbf370b441c4567eee96d157ba58af05f9c6130f7b3618a58a",
+    "Planar/QuantileSplit.lean": "4980e41bcb9771cc5d8f107edcbcaf7238d42864e84e5e91ab9584f0cd28b97a",
+    "Planar/RandomizedCDF.lean": "4605ec266f0974cfb5389e1c8348ba4f7402dfadc1dc4bdd658a80747d0021e2",
+    "Planar/TreeCorridor.lean": "f0bf48408f73c179437586b95f9baf3ae34544146ebfd5fffd84a18b9a8374f8"
+  }
+}
